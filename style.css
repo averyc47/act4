@@ -23,7 +23,12 @@ navigation {
     
     max-width: 1200px;
 }
-
+h1 {
+    /* ERROR 3: Font-weight wrong value */
+    font-weight: bold;
+    /* ERROR 7: Text-align wrong value */
+    text-align: center;
+}
 /* ERROR 4: Class name starting with number (invalid) */
 columns {
     /* ERROR 5: Display flex wrong value */
@@ -164,7 +169,7 @@ button:clicked {
 }
 
 /* ERROR 40: Media query wrong syntax */
-@media screen and (max-width: 768px) {
+@media screen (max-width: 768px) {
     /* Missing 'and' between screen and condition */
     body {
         font-size: 14px;
