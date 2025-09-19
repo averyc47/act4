@@ -164,7 +164,7 @@ button:clicked {
 }
 
 /* ERROR 40: Media query wrong syntax */
-@media screen (max-width: 768px) {
+@media screen and (max-width: 768px) {
     /* Missing 'and' between screen and condition */
     body {
         font-size: 14px;
